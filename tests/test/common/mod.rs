@@ -4,18 +4,9 @@ use bevy_replicon_attributes::prelude::*;
 //third-party shortcuts
 use bevy::prelude::*;
 use bevy_replicon::{prelude::*, shared::backend::connected_client::NetworkId, test_app::{ServerTestAppExt, TestClientEntity}};
-use serde::{Deserialize, Serialize};
 
 //standard shortcuts
 
-
-//-------------------------------------------------------------------------------------------------------------------
-
-#[derive(Component, Default, Debug, Eq, PartialEq, Serialize, Deserialize)]
-pub(super) struct DummyComponent;
-
-#[derive(Component, Default, Debug, Eq, PartialEq, Serialize, Deserialize)]
-pub(super) struct BasicComponent(pub(super) usize);
 
 //-------------------------------------------------------------------------------------------------------------------
 

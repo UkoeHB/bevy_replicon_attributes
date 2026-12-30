@@ -1,5 +1,7 @@
 ## Bevy Replicon Attributes
 
+**12/30/2026: Deprecated, use `bevy_replicon` visibility filters instead.** 
+
 Extends [bevy_replicon](https://github.com/lifescapegame/bevy_replicon) with attributes-based visibility control for server entities and events.
 
 Assumes all client entities are assigned a stable [`NetworkId`](bevy_replicon::prelude::NetworkId) on the server.
